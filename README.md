@@ -1,0 +1,1 @@
+# jeju-safety-rules
